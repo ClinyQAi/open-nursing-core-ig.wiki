@@ -38,7 +38,7 @@ The Open Nursing Core System is a suite of interoperable digital tools providing
 
 **Signoff:**  
 Lincoln Gombedza, Nurse Citizen Developer  
-Date: 23 Nov 2025
+Date: 01 Nov 2025
 
 **Practical Examples:**  
 - If ASR confuses “hyperkalemia” with “hypercalcemia,” Truth Meter and nurse review prevent false notes entering EPR.
